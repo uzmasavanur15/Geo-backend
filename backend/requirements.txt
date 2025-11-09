@@ -16,10 +16,10 @@ python-dotenv==1.0.1
 
 # --- Hugging Face Transformers + LLM Models ---
 transformers==4.45.1
-torch==2.7.1
-tokenizers==0.20.1   # ✅ Fixed version compatible with transformers
-accelerate==0.27.2   # Required for Phi-3 model optimization
-safetensors==0.4.2   # Required for Phi-3 model loading
+torch==2.4.1                # ✅ Stable and available on Render
+tokenizers==0.19.1          # ✅ Compatible with Transformers 4.45
+accelerate==0.27.2
+safetensors==0.4.2
 
 # --- NLP + Fuzzy Matching ---
 rapidfuzz==3.9.3
@@ -34,11 +34,4 @@ qrcode==7.4.2
 pillow==10.3.0
 
 # --- Data Utilities ---
-pandas==2.2.3
-numpy==1.26.4
-
-# --- Logging + Developer Tools ---
-rich==13.9.2
-tqdm==4.66.4
-supabase
-requests
+pa
